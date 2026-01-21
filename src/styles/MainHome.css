@@ -1,0 +1,111 @@
+.mainhome-wrapper {
+  min-height: 100vh;
+  background-size: cover;
+  background-position: center;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* dark overlay */
+.mainhome-wrapper::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(40, 35, 55, 0.75);
+}
+
+/* HEADER BAR */
+.top-bar {
+  position: relative;
+  z-index: 2;
+  height: 70px;
+  padding: 0 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255,255,255,0.05);
+  border-bottom: 1px solid rgba(255,255,255,0.15);
+}
+
+.firm-name {
+  font-size: 20px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.logout-btn {
+  background: #fff;
+  color: #333;
+  border: none;
+  padding: 6px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+/* CONTENT */
+.content-area {
+  position: relative;
+  z-index: 2;
+  max-width: 1100px;
+  margin: 80px auto 0;
+  padding: 0 30px;
+  color: #fff;
+}
+
+.page-title {
+  font-size: 28px;
+  margin-bottom: 40px;
+  font-weight: 600;
+}
+
+/* GRID */
+.system-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+/* CARD */
+.system-card {
+  background: #ffffff;
+  color: #333;
+  padding: 30px;
+  border-radius: 6px;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.system-card img {
+  height: 50px;
+  margin-bottom: 20px;
+}
+
+.system-card h3 {
+  font-size: 18px;
+  margin-bottom: 6px;
+}
+
+.system-card p {
+  font-size: 14px;
+  color: #555;
+}
+
+.system-card.active:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 35px rgba(0,0,0,0.25);
+}
+
+/* DISABLED */
+.system-card.disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.coming-soon {
+  display: inline-block;
+  margin-top: 10px;
+  font-size: 12px;
+  color: #777;
+}

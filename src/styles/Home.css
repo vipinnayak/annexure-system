@@ -1,0 +1,197 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background-color: #f1f5f9;
+}
+.home-wrapper {
+  position: relative;
+}
+/* HEADER */
+.home-header {
+  position: relative;
+  height: 240px;
+  overflow: hidden;
+}
+.back-btn {
+  background: #2f3e52;        /* same as cards */
+  color: #ffffff;
+  border: none;
+  padding: 8px 16px;
+  font-size: 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.back-btn:hover {
+  background: #3d4f66;
+}
+
+.header-bg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(60%);
+}
+
+.header-content {
+  position: absolute;
+  top: 50%;
+  left: 40px;
+  transform: translateY(-50%);
+  color: #ffffff;
+}
+
+.header-content h1 {
+  font-size: 32px;
+  margin: 0;
+  font-weight: 700;
+}
+
+.header-content span {
+  display: block;
+  font-size: 16px;
+  color: #c7d2fe;
+}
+
+/* CARD SECTION */
+.card-section {
+  background: #ffffff;
+  padding: 50px;
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.card {
+  width: 260px;
+  padding: 22px;
+  border-radius: 12px;
+  color: #ffffff;
+  background-color: #334155;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.card:hover {
+  transform: translateY(-6px);
+  background-color: #475569;
+}
+
+/* CONTENT */
+.content-section {
+  padding: 60px 80px;
+  background-color: #f8fafc;
+}
+
+.content-section.light {
+  background-color: #ffffff;
+}
+
+.content-section h2 {
+  color: #1e293b;
+  margin-bottom: 15px;
+}
+
+.content-section p {
+  color: #475569;
+  line-height: 1.7;
+  max-width: 900px;
+}
+
+/* ADS SECTION */
+.ads-section {
+  background-color: #0f172a;
+  padding: 20px 0;
+  overflow: hidden;
+}
+
+.ads-track {
+  display: flex;
+  width: max-content;
+  animation: scrollAds 25s linear infinite;
+}
+
+.ads-track img {
+  height: 120px;
+  margin: 0 20px;
+  border-radius: 10px;
+}
+
+/* ADS ANIMATION */
+@keyframes scrollAds {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+/* ===== MOBILE RESPONSIVE ===== */
+@media (max-width: 768px) {
+
+  /* HEADER text thoda chhota */
+  .header-content h1 {
+    font-size: 24px;
+  }
+
+  .header-content span {
+    font-size: 14px;
+  }
+
+  /* CARDS: ek ke niche ek (3 lines) */
+  .card-section {
+    padding: 25px 15px;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    width: 90%;           /* mobile me chhota */
+    padding: 16px;        /* compact */
+    margin-bottom: 15px;
+  }
+
+  .card h3 {
+    font-size: 16px;
+  }
+
+  .card p {
+    font-size: 13px;
+  }
+
+  /* CONTENT SECTION padding */
+  .content-section {
+    padding: 30px 20px;
+  }
+
+  /* ADS SECTION mobile fix */
+  .ads-section {
+    padding: 15px 0;
+  }
+
+  .ads-track img {
+    height: 70px;        
+    margin: 0 10px;
+    border-radius: 8px;
+  }
+  /* ===== LOGOUT BUTTON ===== */
+
+
+.logout-btn {
+  background: transparent;
+  color: #2f3e52;
+  border: 1.5px solid #2f3e52;
+  padding: 7px 16px;
+  font-size: 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.logout-btn:hover {
+  background: #2f3e52;
+  color: #ffffff;
+}
+
+}

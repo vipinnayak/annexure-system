@@ -1,0 +1,39 @@
+.company-wrapper {
+  padding: 40px;
+  background: #f1f5f9;
+  min-height: 100vh;
+}
+
+.company-wrapper h1 {
+  margin-bottom: 5px;
+  color: #1e293b;
+}
+
+.company-wrapper p {
+  margin-bottom: 30px;
+  color: #475569;
+}
+
+/* GRID */
+.company-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+/* CARD */
+.company-card {
+  background: #334155;
+  color: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.company-card:hover {
+  background: #475569;
+  transform: translateY(-5px);
+}

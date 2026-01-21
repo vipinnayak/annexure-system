@@ -1,0 +1,85 @@
+/* ===== WRAPPER ===== */
+.store-wrapper {
+  min-height: 100vh;
+  background-color: #f1f5f9;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* ===== HEADER ===== */
+.store-header {
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 20px 30px;
+  background: linear-gradient(90deg, #1f1435);
+  color: #ffffff;
+}
+
+/* BACK BUTTON */
+.back-btn {
+  background-color: rgba(255, 255, 255, 0.2);
+  border: none;
+  color: #ffffff;
+  font-size: 14px;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  margin-right: 20px;      /* FIX: overlap removed */
+  white-space: nowrap;
+}
+
+.back-btn:hover {
+  background-color: rgba(255, 255, 255, 0.35);
+}
+
+/* HEADER TITLE */
+.store-header h1 {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.store-header span {
+  display: block;
+  font-size: 14px;
+  font-weight: 400;
+  color: #dbeafe;
+}
+
+/* ===== CARD SECTION ===== */
+.store-card-section {
+  padding: 40px 50px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 22px;
+}
+
+/* ===== CARDS ===== */
+.store-card {
+  background-color: #65597d;
+  color: #ffffff;
+  padding: 20px 18px;      /* FIX: smaller size */
+  border-radius: 12px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  min-height: 130px;       /* FIX: controlled height */
+}
+
+.store-card h3 {
+  margin-bottom: 8px;
+  font-size: 18px;
+}
+
+.store-card p {
+  font-size: 13px;
+  opacity: 0.9;
+}
+
+/* HOVER */
+.store-card:hover {
+  transform: translateY(-5px);
+  background-color: #000080;
+}

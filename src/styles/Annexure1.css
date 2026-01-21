@@ -1,0 +1,186 @@
+/* ===== PAGE BASE ===== */
+.annexure-wrapper {
+  padding: 30px;
+  background-color: #ecfdf5;
+  min-height: 100vh;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* ===== BACK BUTTON ===== */
+.back-btn {
+  margin-bottom: 20px;
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: none;
+  background-color: #22c55e;
+  color: #ffffff;
+  cursor: pointer;
+  font-size: 14px;
+}
+.back-btn:hover {
+  background-color: #16a34a;
+}
+
+/* ===== HEADINGS ===== */
+.annexure-wrapper h2 {
+  margin-bottom: 6px;
+  color: #065f46;
+}
+.annexure-wrapper p {
+  color: #047857;
+  margin-bottom: 20px;
+}
+
+/* ===== UPLOAD BOX ===== */
+.upload-box {
+  border: 2px dashed #86efac;
+  padding: 30px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  text-align: center;
+  background-color: #ffffff;
+}
+.upload-box p {
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+/* ===== SEND BUTTON ===== */
+.send-btn {
+  margin-bottom: 30px;
+  padding: 10px 20px;
+  border-radius: 6px;
+  border: none;
+  background-color: #16a34a;
+  color: #ffffff;
+  font-size: 14px;
+  cursor: pointer;
+}
+.send-btn:hover {
+  background-color: #15803d;
+}
+.send-btn:disabled {
+  background-color: #86efac;
+  cursor: not-allowed;
+}
+
+/* ===== TABLE ===== */
+.table-wrapper {
+  overflow-x: auto;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.table-wrapper table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.table-wrapper thead th {
+  background-color: #bbf7d0;
+  color: #065f46;
+  padding: 10px;
+  border: 1px solid #86efac;
+  text-align: left;
+}
+
+.table-wrapper tbody td {
+  padding: 8px;
+  border: 1px solid #d1fae5;
+  color: #064e3b;
+}
+
+.table-wrapper tbody tr:hover {
+  background-color: #f0fdf4;
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 768px) {
+  .annexure-wrapper {
+    padding: 20px 15px;
+  }
+
+  .send-btn {
+    width: 100%;
+  }
+
+  .table-wrapper table {
+    font-size: 12px;
+  }
+}
+/* ===== TOP BAR ===== */
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+/* VIEW FINAL DATA BUTTON */
+.view-btn {
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: none;
+  background-color: #0d9488;
+  color: #ffffff;
+  font-size: 14px;
+  cursor: pointer;
+}
+.view-btn:hover {
+  background-color: #0f766e;
+}
+.column-info-box {
+  background: #f0fdf4;
+  border: 1px solid #86efac;
+  border-left: 5px solid #22c55e;
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin: 15px 0 20px;
+  font-size: 14px;
+}
+
+.column-info-box ul {
+  margin: 8px 0;
+  padding-left: 18px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 4px 20px;
+}
+
+.column-info-box li {
+  color: #14532d;
+}
+
+.column-info-box strong {
+  color: #065f46;
+}
+
+.note-text {
+  display: block;
+  margin-top: 6px;
+  font-size: 12px;
+  color: #166534;
+}
+/* Back Button */
+.back-btn {
+  background-color: #1f2933;
+  color: #ffffff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  margin-bottom: 12px;
+  transition: background-color 0.3s ease;
+}
+
+.back-btn:hover {
+  background-color: #374151;
+}
+
+/* Optional: align top-left */
+.annexure-wrapper {
+  padding: 16px;
+}

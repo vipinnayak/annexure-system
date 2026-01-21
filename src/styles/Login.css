@@ -1,0 +1,133 @@
+/* ===== BASE ===== */
+.login-wrapper {
+  height: 100vh;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* ===== BACKGROUND SLIDER ===== */
+.login-slider {
+  position: absolute;
+  inset: 0;
+  background: #65597d; /* 🎯 requested color */
+  overflow: hidden;
+  z-index: 1;
+}
+
+/* Dark overlay for professionalism */
+.login-slider::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+  z-index: 2;
+}
+
+/* ===== SLIDER TRACK ===== */
+.slider-track {
+  position: absolute;
+  bottom: 15%;
+  display: flex;
+  gap: 25px;
+  animation: slideImages 40s linear infinite;
+  z-index: 1;
+}
+
+.slider-track img {
+  width: 260px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+/* ===== ANIMATION ===== */
+@keyframes slideImages {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* ===== LOGIN CARD CENTER ===== */
+.login-card-wrapper {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 5;
+}
+
+/* ===== LOGIN CARD ===== */
+.login-card {
+  width: 380px;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 35px 30px;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.35);
+  text-align: center;
+}
+
+.login-card h2 {
+  margin-bottom: 25px;
+  color: #3f3351;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+/* ===== INPUTS ===== */
+.login-card input {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 16px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+  outline: none;
+}
+
+.login-card input:focus {
+  border-color: #65597d;
+  box-shadow: 0 0 0 2px rgba(101, 89, 125, 0.15);
+}
+
+/* ===== BUTTON ===== */
+.login-card button {
+  width: 100%;
+  padding: 12px;
+  background: #65597d;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-card button:hover {
+  background: #54486a;
+}
+
+/* ===== FOOTER TEXT ===== */
+.login-note {
+  margin-top: 18px;
+  font-size: 12px;
+  color: #6b7280;
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 768px) {
+  .slider-track {
+    display: none;
+  }
+
+  .login-card {
+    width: 90%;
+  }
+}
