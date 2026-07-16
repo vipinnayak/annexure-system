@@ -6,6 +6,8 @@ import lighthouseLogo from "../assets/lighthouselogo.jpeg";
 import industryLogo from "../assets/ip.jpeg";
 import tallyLogo from "../assets/tp.jpeg";
 import officeBg from "../assets/officebg.jpg";
+import SapLogo from '../assets/SapLogo.jpg'
+
 
 const MainHome = () => {
   const navigate = useNavigate();
@@ -37,7 +39,7 @@ const MainHome = () => {
           {/* 🔦 Lighthouse */}
           <div
             className="system-card active"
-            onClick={() => navigate("/companies")}
+            onClick={() => navigate("/home")}
           >
             <img src={lighthouseLogo} alt="Lighthouse ERP" />
             <h3>Lighthouse</h3>
@@ -45,20 +47,39 @@ const MainHome = () => {
           </div>
 
           {/* 🏭 Industry */}
-          <div className="system-card disabled">
-            <img src={industryLogo} alt="Industry System" />
-            <h3>Industry</h3>
-            <p>Manufacturing & Compliance</p>
-            <span className="coming-soon">Coming Soon</span>
-          </div>
+          <div
+  className="system-card active"
+  onClick={() => navigate("/IndustryPrimeHome")}
+>
+  <img src={industryLogo} alt="IndustryPrimeHome" />
+  <h3>Industry Prime</h3>
+  <p>Manufacturing & Compliance</p>
+</div>
+ <div
+  className="system-card active"
+  onClick={() => navigate("/tallyhome")}
+>
+  <img src={tallyLogo} alt="Tally System" />
+  <h3>Tally</h3>
+  <p>Accounts & GST Integration</p>
+</div>
+
+ <div
+  className="system-card active"
+  onClick={() => navigate("/saphome")}
+>
+  <img src={SapLogo} alt="Tally System" />
+  <h3>SAP</h3>
+  <p>Accounts & GST Integration</p>
+</div>
 
           {/* 📊 Tally */}
-          <div className="system-card disabled">
+          {/* <div className="system-card disabled">
             <img src={tallyLogo} alt="Tally System" />
             <h3>Tally</h3>
             <p>Accounts & GST Integration</p>
             <span className="coming-soon">Coming Soon</span>
-          </div>
+          </div> */}
 
         </div>
       </div>

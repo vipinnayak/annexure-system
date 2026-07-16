@@ -55,7 +55,7 @@ const navigate = useNavigate();
   XLSX.utils.book_append_sheet(workbook, worksheet, "Final Data");
 
   // 5️⃣ Download file
-  XLSX.writeFile(workbook, "S17.xlsx");
+  XLSX.writeFile(workbook, "Stock available but indent approved for same item.xlsx");
 };
 
 

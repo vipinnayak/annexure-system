@@ -3,7 +3,7 @@ import * as XLSX from "xlsx";
 import "../styles/Annexure1.css";
 import { useNavigate } from "react-router-dom";
 const GOOGLE_SCRIPT_URL =
-  "https://script.google.com/macros/s/AKfycbxMN00Q9QpWpD8cplrlewTyjKrFejaYLJpzNgaGjUGpeBpL9BK7MSPTmdF84P-E4Gky/exec";
+  "https://script.google.com/macros/s/AKfycbxaTr4coNV9c0dvrThkELifhhNRHDgM9CDpxIFBQlPdg6JD2s9Q2zZyMtTO1sV1qnGGsQ/exec";
 
 const FinalData = () => {
   const [sheetData, setSheetData] = useState([]);
@@ -55,7 +55,7 @@ const navigate = useNavigate();
   XLSX.utils.book_append_sheet(workbook, worksheet, "Final Data");
 
   // 5️⃣ Download file
-  XLSX.writeFile(workbook, "S11.xlsx");
+  XLSX.writeFile(workbook, "Division Wise Consumption.xlsx");
 };
 
 

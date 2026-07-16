@@ -43,7 +43,7 @@ const CompanyList = () => {
     localStorage.setItem("selectedCompany", companyName);
 
     // ✅ HOME PAGE OPEN
-    navigate("/home");
+    navigate("/");
   };
 
   return (

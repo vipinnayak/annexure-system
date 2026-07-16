@@ -5,7 +5,7 @@ import "../styles/Annexure1.css";
 
 /* ✅ GOOGLE SCRIPT URL */
 const GOOGLE_SCRIPT_URL =
-  "https://script.google.com/macros/s/AKfycbzsansW2VJ4qJY7V2fmb10j1G-_BQlHfLH_f0rcG0nzhughCS1fu9cmZJiAV9kJHtvX/exec";
+  "https://script.google.com/macros/s/AKfycbx6oEb-7vkiVadIYCx3anrX5QWiIIoR7X-AHvL3QNW9HmOBek1MdV-7-4BGFXpa7uvFtQ/exec";
 
 const StoreAnnexure11 = () => {
   const navigate = useNavigate();

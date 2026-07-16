@@ -5,7 +5,7 @@ import "../styles/Annexure1.css";
 
 /* ✅ GOOGLE SCRIPT URL */
 const GOOGLE_SCRIPT_URL =
-  "https://script.google.com/macros/s/AKfycbx7bosgvth7Ev4r5kRdxpHzyxjprRRzfRW978NPjYraHFyZinjLrvo_2IDTUkMN8G70uw/exec";
+  "https://script.google.com/macros/s/AKfycbw92XHdjiZt3XByCj938Px89wCaV2_ViDzmFGW8FZ9tL-F7pgMQmo-knZPdqkTlVLt6/exec";
 
 const Annexure3 = () => {
   const navigate = useNavigate();

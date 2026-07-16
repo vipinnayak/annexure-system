@@ -3,7 +3,7 @@ import * as XLSX from "xlsx";
 import "../styles/Annexure1.css";
 import { useNavigate } from "react-router-dom";
 const GOOGLE_SCRIPT_URL =
-  "https://script.google.com/macros/s/AKfycbxMN00Q9QpWpD8cplrlewTyjKrFejaYLJpzNgaGjUGpeBpL9BK7MSPTmdF84P-E4Gky/exec";
+  "https://script.google.com/macros/s/AKfycbyP8QKaISeWlq7gJ_2FF_9sdBbap7eJS_iFYPXs7h_lRYMqEgc9B0qFQIuasTNd_H_9/exec";
 
 const FinalData = () => {
   const [sheetData, setSheetData] = useState([]);
@@ -55,7 +55,7 @@ const navigate = useNavigate();
   XLSX.utils.book_append_sheet(workbook, worksheet, "Final Data");
 
   // 5️⃣ Download file
-  XLSX.writeFile(workbook, "S7.xlsx");
+  XLSX.writeFile(workbook, "Stock Movement Analysis.xlsx");
 };
 
 
@@ -64,7 +64,7 @@ const navigate = useNavigate();
 <button className="back-btn" onClick={() => navigate(-1)}>
         ← Back
       </button>
-      <h2>Annexure 1 – Final Data</h2>
+      <h2>Stock Movement Analysis</h2>
 
       <button className="send-btn" onClick={downloadExcel}>
         Download Report

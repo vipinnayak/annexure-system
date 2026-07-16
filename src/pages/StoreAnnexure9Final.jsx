@@ -3,7 +3,7 @@ import * as XLSX from "xlsx";
 import "../styles/Annexure1.css";
 import { useNavigate } from "react-router-dom";
 const GOOGLE_SCRIPT_URL =
-  "https://script.google.com/macros/s/AKfycbxMN00Q9QpWpD8cplrlewTyjKrFejaYLJpzNgaGjUGpeBpL9BK7MSPTmdF84P-E4Gky/exec";
+  "https://script.google.com/macros/s/AKfycbw91FpDPNmqEl8iJtOSN-CiZYHGVLIJ85EATk2E7-G1lYTrAp5-SXYaB2B9cmTT7x7nMA/exec";
 
 const FinalData = () => {
   const [sheetData, setSheetData] = useState([]);
@@ -55,7 +55,7 @@ const navigate = useNavigate();
   XLSX.utils.book_append_sheet(workbook, worksheet, "Final Data");
 
   // 5️⃣ Download file
-  XLSX.writeFile(workbook, "S9.xlsx");
+  XLSX.writeFile(workbook, "Slow Moving List.xlsx");
 };
 
 

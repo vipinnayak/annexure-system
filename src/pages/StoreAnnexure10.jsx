@@ -5,7 +5,7 @@ import "../styles/Annexure1.css";
 
 /* ✅ GOOGLE SCRIPT URL */
 const GOOGLE_SCRIPT_URL =
-  "https://script.google.com/macros/s/AKfycbzsansW2VJ4qJY7V2fmb10j1G-_BQlHfLH_f0rcG0nzhughCS1fu9cmZJiAV9kJHtvX/exec";
+  "https://script.google.com/macros/s/AKfycbz85_pPO6OpGgBeaKXhKh_Xeh4ywIKTRwIor6ZcJowWjsi9i2lkIjVdq7Ad4yXYx08A/exec";
 
 const StoreAnnexure10 = () => {
   const navigate = useNavigate();
@@ -83,7 +83,7 @@ const StoreAnnexure10 = () => {
 </button>
       </div>
 
-      <h2>Annexure 1</h2>
+      <h2>Excess stock kep _ Months Consumption</h2>
       <p>Purchase Records</p>
 <div className="column-info-box">
   <strong>Required Excel Columns (in same order):</strong>

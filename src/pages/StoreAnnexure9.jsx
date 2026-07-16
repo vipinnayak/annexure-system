@@ -5,7 +5,7 @@ import "../styles/Annexure1.css";
 
 /* ✅ GOOGLE SCRIPT URL */
 const GOOGLE_SCRIPT_URL =
-  "https://script.google.com/macros/s/AKfycbzsansW2VJ4qJY7V2fmb10j1G-_BQlHfLH_f0rcG0nzhughCS1fu9cmZJiAV9kJHtvX/exec";
+  "https://script.google.com/macros/s/AKfycbzknoun6DNNFGRq8iPMivMpcr-b70wJAPsEG3gUi82zDNt3gaBTNtSLXNmpYN7RM-J-rw/exec";
 
 const StoreAnnexure9 = () => {
   const navigate = useNavigate();
@@ -83,26 +83,22 @@ const StoreAnnexure9 = () => {
 </button>
       </div>
 
-      <h2>Slow Moving List</h2>
-      <p>Criteria: Opening Stock 01.04.23 and consumpton Slow observed (Reported Closing Value More than 3,000/-)</p>
+      <h2>SLOW MOVING LIST</h2>
+      {/* <p>Purchase Records</p> */}
 <div className="column-info-box">
   <strong>Required Excel Columns (in same order):</strong>
   <ul>
-    <li>Sl. NO.</li>
-    <li>Item Class Name</li>
     <li>Item Code</li>
     <li>Item Name</li>
     <li>UM</li>
-    <li>Opening Stock (01.04.23)</li>
-    <li>Opening Value</li>
+    <li>Opening Stock</li>
     <li>Qty recd</li>
-    <li>Value recd</li>
     <li>Qty Issued</li>
+    <li>Closing Qty</li>
+    <li>Opening Value</li>
+    <li>Value recd</li>
     <li>Value Issued</li>
-    <li>Closing Qty (30.09.25)</li>
     <li>Closing Value</li>
-    <li>% Age of Consmp.</li>
-    <li>Item Group</li>
   </ul>
   <span className="note-text">
     ⚠ These Column Headers Must Be Present In Raw Data.

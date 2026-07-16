@@ -5,19 +5,22 @@ import "../styles/Annexure1.css";
 
 /* ✅ GOOGLE SCRIPT URL */
 const GOOGLE_SCRIPT_URL =
-  "https://script.google.com/macros/s/AKfycbzsansW2VJ4qJY7V2fmb10j1G-_BQlHfLH_f0rcG0nzhughCS1fu9cmZJiAV9kJHtvX/exec";
+  "https://script.google.com/macros/s/AKfycbwC2mVM6VJYd4zhLZCMScqR7LOpL3cxwgoLKSiuhaMeJLEap3Ywlr0PNxemN8BE6v7J/exec";
 
 const StoreAnnexure1 = () => {
   const navigate = useNavigate();
-  const [headers, setHeaders] = useState([]);
-  const [data, setData] = useState([]);
+
+  /* ===== STATES ===== */
+  const [headers1, setHeaders1] = useState([]);
+  const [data1, setData1] = useState([]);
+
+  const [headers2, setHeaders2] = useState([]);
+  const [data2, setData2] = useState([]);
+
   const [loading, setLoading] = useState(false);
 
-  /* ===== HANDLE EXCEL UPLOAD ===== */
-  const handleFileUpload = (e) => {
-    const file = e.target.files[0];
-    if (!file) return;
-
+  /* ===== COMMON EXCEL READER ===== */
+  const readExcel = (file, setHeaders, setData) => {
     const reader = new FileReader();
     reader.onload = (evt) => {
       const binaryStr = evt.target.result;
@@ -35,9 +38,20 @@ const StoreAnnexure1 = () => {
     reader.readAsBinaryString(file);
   };
 
+  /* ===== FILE UPLOAD HANDLERS ===== */
+  const handleFileUpload1 = (e) => {
+    const file = e.target.files[0];
+    if (file) readExcel(file, setHeaders1, setData1);
+  };
+
+  const handleFileUpload2 = (e) => {
+    const file = e.target.files[0];
+    if (file) readExcel(file, setHeaders2, setData2);
+  };
+
   /* ===== SEND DATA TO GOOGLE SHEET ===== */
-  const sendToGoogleSheet = async () => {
-    if (headers.length === 0 || data.length === 0) {
+  const sendToGoogleSheet = async (annexureName, headers, rows) => {
+    if (headers.length === 0 || rows.length === 0) {
       alert("Please upload Excel file first");
       return;
     }
@@ -46,21 +60,17 @@ const StoreAnnexure1 = () => {
     try {
       const response = await fetch(GOOGLE_SCRIPT_URL, {
         method: "POST",
-        body: JSON.stringify({
-          annexure: "Annexure-1",
-          headers,
-          rows: data
-        })
+        body: JSON.stringify({ annexure: annexureName, headers, rows })
       });
 
       const result = JSON.parse(await response.text());
       if (result.status === "success") {
-        alert("✅ Data Processed Successfully");
+        alert(`✅ ${annexureName} Data Processed Successfully`);
       } else {
-        alert("❌ Script error: " + result.message);
+        alert("❌ Script Error: " + result.message);
       }
-    } catch (error) {
-      alert("❌ Network / Script error");
+    } catch {
+      alert("❌ Network / Script Error");
     } finally {
       setLoading(false);
     }
@@ -69,82 +79,98 @@ const StoreAnnexure1 = () => {
   return (
     <div className="annexure-wrapper">
 
-      {/* ===== TOP ACTION BAR ===== */}
+      {/* ===== TOP BAR ===== */}
       <div className="top-bar">
         <button className="back-btn" onClick={() => navigate("/store")}>
           ← Back to Store
         </button>
 
-       <button
-  className="view-btn"
-  onClick={() => navigate("/store/store-1/final")}
->
-  View Final Data
-</button>
+        <div style={{ display: "flex", gap: "10px" }}>
+          <button
+            className="send-btn"
+            disabled={loading || headers1.length === 0}
+            onClick={() =>
+              sendToGoogleSheet("Annexure-1", headers1, data1)
+            }
+          >
+            {loading ? "Processing..." : "Process Annexure-1"}
+          </button>
+
+          <button
+            className="send-btn"
+            disabled={loading || headers2.length === 0}
+            onClick={() =>
+              sendToGoogleSheet("Annexure-2", headers2, data2)
+            }
+          >
+            {loading ? "Processing..." : "Process Annexure-2"}
+          </button>
+
+          <button
+            className="view-btn"
+            onClick={() => navigate("/store/store-1/final")}
+          >
+            View Final Data
+          </button>
+        </div>
       </div>
 
       <h2>Material purchased from Period to Period but not issued till Period which is already in stock</h2>
       <p>Purchase Records</p>
-<div className="column-info-box">
-  <strong>Required Excel Columns (in same order):</strong>
-  <ul>
-    <li>Sl. No.</li>
-    <li>Item Class Name</li>
-    <li>Item Code</li>
-    <li>GRN Date</li>
-    <li>Item Name</li>
-    <li>UM</li>
-    <li>Opening Stock (01.04.25)</li>
-    <li>Opening Value</li>
-    <li>Qty recd</li>
-    <li>Value recd</li>
-    <li>Qty Issued</li>
-    <li>Value Issued</li>
-    <li>Closing Qty (25.10.25)</li>
-    <li>Closing Value</li>
-    <li>Last Purch. Rate</li>
-    <li>Item Group</li>
-  </ul>
-  <span className="note-text">
-    ⚠ These Column Headers Must Be Present In Raw Data.
-  </span>
-</div>
-      {/* FILE UPLOAD */}
+
+      {/* ================= FIRST DATA ================= */}
+      <h3>Upload First Excel Data (Annexure-1)</h3>
       <div className="upload-box">
-        <input
-          type="file"
-          accept=".xlsx,.xls"
-          onChange={handleFileUpload}
-        />
-        <p>Upload Excel file (.xls / .xlsx)</p>
+        <input type="file" accept=".xlsx,.xls" onChange={handleFileUpload1} />
+        <p>Upload First Excel File</p>
       </div>
 
-      {/* SEND BUTTON */}
-      {headers.length > 0 && (
-        <button
-          onClick={sendToGoogleSheet}
-          disabled={loading}
-          className="send-btn"
-        >
-          {loading ? "Sending..." : "Process Data"}
-        </button>
-      )}
-
-      {/* TABLE */}
-      {headers.length > 0 && (
+      {headers1.length > 0 && (
         <div className="table-wrapper">
           <table>
             <thead>
               <tr>
-                {headers.map((h, i) => (
+                {headers1.map((h, i) => (
                   <th key={i}>{h}</th>
                 ))}
               </tr>
             </thead>
             <tbody>
-              {data.map((row, r) => (
+              {data1.map((row, r) => (
                 <tr key={r}>
-                  {headers.map((_, c) => (
+                  {headers1.map((_, c) => (
+                    <td key={c}>{row[c]}</td>
+                  ))}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      )}
+
+      {/* ================= SECOND DATA ================= */}
+      <h3 style={{ marginTop: "40px" }}>
+        Upload Second Excel Data (Annexure-2)
+      </h3>
+      <div className="upload-box">
+        <input type="file" accept=".xlsx,.xls" onChange={handleFileUpload2} />
+        <p>Upload Second Excel File</p>
+      </div>
+
+      {headers2.length > 0 && (
+        <div className="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                {headers2.map((h, i) => (
+                  <th key={i}>{h}</th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {data2.map((row, r) => (
+                <tr key={r}>
+                  {headers2.map((_, c) => (
                     <td key={c}>{row[c]}</td>
                   ))}
                 </tr>

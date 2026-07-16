@@ -5,7 +5,7 @@ import "../styles/Annexure1.css";
 
 /* ✅ GOOGLE SCRIPT URL */
 const GOOGLE_SCRIPT_URL =
-  "https://script.google.com/macros/s/AKfycbx7bosgvth7Ev4r5kRdxpHzyxjprRRzfRW978NPjYraHFyZinjLrvo_2IDTUkMN8G70uw/exec";
+  "https://script.google.com/macros/s/AKfycbz8BEjlobM5o6RQEF5maVsmknkoxgwQ-hZo4au_5TrSRMXlh8Cx6UhONz6skEr21log/exec";
 
 const StoreAnnexure18 = () => {
   const navigate = useNavigate();
@@ -83,20 +83,26 @@ const StoreAnnexure18 = () => {
 </button>
       </div>
 
-      <h2>ABC ANANLYSIS</h2>
-      <p>Purchase Records</p>
+      <h2>ABC Analysis Closing Value</h2>
+      {/* <p>Purchase Records</p> */}
 <div className="column-info-box">
   <strong>Required Excel Columns (in same order):</strong>
   <ul>
-     <li>Sl. No.</li>
-    <li>Item code</li>
+    <li>Div.</li>
+    <li>Indent Number</li>
+    <li>Indent Date</li>
+    <li>Appr Date</li>
+    <li>Item Code</li>
     <li>Item Name</li>
-    <li>ABC</li>
-
+    <li>Required Date</li>
+    <li>UM</li>
+    <li>Net Indent Quantity</li>
+    <li>Exe Qty (PO)</li>
+    <li>Bal Qty (PO)</li>
+    <li>Prov. Rate</li>
   </ul>
   <span className="note-text">
     ⚠ These Column Headers Must Be Present In Raw Data.
-    “Please name the column you want to analyze as ‘ABC’ and enter the required data in it.”
   </span>
 </div>
       {/* FILE UPLOAD */}

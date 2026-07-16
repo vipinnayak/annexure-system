@@ -4,7 +4,7 @@ import "../styles/Annexure1.css";
 import { useNavigate } from "react-router-dom";
 
 const GOOGLE_SCRIPT_URL =
-  "https://script.google.com/macros/s/AKfycbxMN00Q9QpWpD8cplrlewTyjKrFejaYLJpzNgaGjUGpeBpL9BK7MSPTmdF84P-E4Gky/exec";
+  "https://script.google.com/macros/s/AKfycbwmRxuoHyEbPaztMMlAkrXIIWDciJTF77LDl_oF-_nhj5X4VnG-wOrTbqD_9Lh4oQFGGA/exec";
 
 const FinalData = () => {
   const [sheetData, setSheetData] = useState([]);
@@ -56,7 +56,7 @@ const FinalData = () => {
   XLSX.utils.book_append_sheet(workbook, worksheet, "Final Data");
 
   // 5️⃣ Download file
-  XLSX.writeFile(workbook, "S1.xlsx");
+  XLSX.writeFile(workbook, "Material Purchased from Period to Period but not issued till Period which is already in stock.xlsx");
 };
 
 
@@ -65,7 +65,7 @@ const FinalData = () => {
 <button className="back-btn" onClick={() => navigate(-1)}>
         ← Back
       </button>
-      <h2>Material purchased from 01.04.25 to 30.09.25 but not issued till 25.10.25 which is already in stock</h2>
+      <h2>Material purchased from Period to Period but not issued till Period which is already in stock</h2>
 
       <button className="send-btn" onClick={downloadExcel}>
         Download Report

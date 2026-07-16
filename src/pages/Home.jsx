@@ -35,25 +35,66 @@ const Home = () => {
 
 </header>
       {/* ===== CARD SECTION ===== */}
-      <section className="card-section">
-        <div
-          className="card dark-card"
-          onClick={() => navigate("/store")}
-        >
-          <h3>Store</h3>
-          <p>Generate and manage annexure securely</p>
-        </div>
+      {/* ===== CARD SECTION ===== */}
+<section className="card-section">
 
-        <div className="card dark-card">
-          <h3>Demo 2</h3>
-          <p>Future MIS integration</p>
-        </div>
+  {/* STORE */}
+  <div
+    className="card dark-card"
+    onClick={() => navigate("/store")}
+  >
+    <h3>Store</h3>
+    <p>Generate and manage annexure securely</p>
+  </div>
+<div
+    className="card dark-card"
+    onClick={() => navigate("/AP")}
+  >
+    <h3>Accounts and Finance</h3>
+    <p>Web-based reports & integration annexures</p>
+  </div>
 
-        <div className="card dark-card">
-          <h3>Demo 3</h3>
-          <p>Audit & compliance support</p>
-        </div>
-      </section>
+  {/* WEBBRIDGE */}
+  <div
+    className="card dark-card"
+    onClick={() => navigate("/Marketing")}
+  >
+    <h3>Marketing</h3>
+    <p>Web-based reports & integration annexures</p>
+  </div>
+
+  {/* FUTURE */}
+  <div
+    className="card dark-card"
+    onClick={() => navigate("/WB")}
+  >
+    <h3>Web-Bridge</h3>
+    <p>Web-based reports & integration annexures</p>
+  </div>
+  <div
+    className="card dark-card"
+    onClick={() => navigate("/SP")}
+  >
+    <h3>Store and Purchase</h3>
+    <p>Web-based reports & integration annexures</p>
+  </div>
+  <div
+    className="card dark-card"
+    onClick={() => navigate("/RM")}
+  >
+    <h3>Raw-Material</h3>
+    <p>Web-based reports & integration annexures</p>
+  </div>
+  <div
+    className="card dark-card"
+    onClick={() => navigate("/OD")}
+  >
+    <h3>Other Department(ERP,HR,VIGILENCE)</h3>
+    <p>Web-based reports & integration annexures</p>
+  </div>
+
+</section>
+
 
       {/* ===== ABOUT SECTION ===== */}
       <section className="content-section">
