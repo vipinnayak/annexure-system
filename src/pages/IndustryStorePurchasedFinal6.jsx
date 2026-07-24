@@ -5,7 +5,7 @@ import { useNavigate } from "react-router-dom";
 const GOOGLE_SCRIPT_URL =
   "https://script.google.com/macros/s/AKfycbwnmK7ejITDNTC-NvoEQz4q514qqfxNi6OQ2NsNxV7ysJMtRjQn_dkUiXoCadP27F0XlA/exec";
 
-const Industry_Store_Purchased_Final8 = () => {
+const IndustryStorePurchasedFinal6 = () => {
   const [sheetData, setSheetData] = useState([]);
 const navigate = useNavigate();
   useEffect(() => {
@@ -55,7 +55,7 @@ const navigate = useNavigate();
   XLSX.utils.book_append_sheet(workbook, worksheet, "Final Data");
 
   // 5️⃣ Download file
-  XLSX.writeFile(workbook, "Old PO Pending and New PO made at higher rate and Executed.xlsx");
+  XLSX.writeFile(workbook, "Material Excess Received against PO for more than 10 percent.xlsx");
 };
 
 
@@ -64,7 +64,7 @@ const navigate = useNavigate();
 <button className="back-btn" onClick={() => navigate(-1)}>
         ← Back
       </button>
-      <h2>Old PO Pending and New PO made at higher rate and Executed</h2>
+      <h2>Material Excess Received against PO for more than 10 percent</h2>
 
       <button className="send-btn" onClick={downloadExcel}>
         Download Report
@@ -96,4 +96,4 @@ const navigate = useNavigate();
   );
 };
 
-export default Industry_Store_Purchased_Final8;
+export default IndustryStorePurchasedFinal6;

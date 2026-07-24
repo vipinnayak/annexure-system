@@ -204,6 +204,7 @@ import SPFINAL11 from "./pages/SPFINAL11";
 import SPFINAL12 from "./pages/SPFINAL12";
 import SPFINAL13 from "./pages/SPFINAL13";
 import SPFINAL14 from "./pages/SPFINAL14";
+import SPFINAL15 from "./pages/SPFINAL15";
 import SP1 from "./pages/SP1";
 import SP2 from "./pages/SP2";
 import SP3 from "./pages/SP3";
@@ -218,27 +219,28 @@ import SP11 from "./pages/SP11";
 import SP12 from "./pages/SP12";
 import SP13 from "./pages/SP13";
 import SP14 from "./pages/SP14";
-import Industry_Store_Purchased from "./pages/Industry_Store_Purchased";
-import Industry_Store_Purchased1 from "./pages/Industry_Store_Purchased1";
-import Industry_Store_Purchased2 from "./pages/Industry_Store_Purchased2";
-import Industry_Store_Purchased3 from "./pages/Industry_Store_Purchased3";
-import Industry_Store_Purchased4 from "./pages/Industry_Store_Purchased4";
-import Industry_Store_Purchased5 from "./pages/Industry_Store_Purchased5";
-import Industry_Store_Purchased6 from "./pages/Industry_Store_Purchased6";
-import Industry_Store_Purchased7 from "./pages/Industry_Store_Purchased7";
-import Industry_Store_Purchased8 from "./pages/Industry_Store_Purchased8";
-import Industry_Store_Purchased9 from "./pages/Industry_Store_Purchased9";
-import Industry_Store_Purchased10 from "./pages/Industry_Store_Purchased10";
-import Industry_Store_Purchased_Final1 from "./pages/Industry_Store_Purchased_Final1";
-import Industry_Store_Purchased_Final2 from "./pages/Industry_Store_Purchased_Final2";
-import Industry_Store_Purchased_Final3 from "./pages/Industry_Store_Purchased_Final3";
-import Industry_Store_Purchased_Final4 from "./pages/Industry_Store_Purchased_Final4";
-import Industry_Store_Purchased_Final5 from "./pages/Industry_Store_Purchased_Final5";
-import Industry_Store_Purchased_Final6 from "./pages/Industry_Store_Purchased_Final6";
-import Industry_Store_Purchased_Final7 from "./pages/Industry_Store_Purchased_Final7";
-import Industry_Store_Purchased_Final8 from "./pages/Industry_Store_Purchased_Final8";
-import Industry_Store_Purchased_Final9 from "./pages/Industry_Store_Purchased_Final9";
-import Industry_Store_Purchased_Final10 from "./pages/Industry_Store_Purchased_Final10";
+import SP15 from "./pages/SP15";
+import IndustryStorePurchased from "./pages/IndustryStorePurchased";
+import IndustryStorePurchased1 from "./pages/IndustryStorePurchased1";
+import IndustryStorePurchased2 from "./pages/IndustryStorePurchased2";
+import IndustryStorePurchased3 from "./pages/IndustryStorePurchased3";
+import IndustryStorePurchased4 from "./pages/IndustryStorePurchased4";
+import IndustryStorePurchased5 from "./pages/IndustryStorePurchased5";
+import IndustryStorePurchased6 from "./pages/IndustryStorePurchased6";
+import IndustryStorePurchased7 from "./pages/IndustryStorePurchased7";
+import IndustryStorePurchased8 from "./pages/IndustryStorePurchased8";
+import IndustryStorePurchased9 from "./pages/IndustryStorePurchased9";
+import IndustryStorePurchased10 from "./pages/IndustryStorePurchased10";
+import IndustryStorePurchasedFinal1 from "./pages/IndustryStorePurchasedFinal1";
+import IndustryStorePurchasedFinal2 from "./pages/IndustryStorePurchasedFinal2";
+import IndustryStorePurchasedFinal3 from "./pages/IndustryStorePurchasedFinal3";
+import IndustryStorePurchasedFinal4 from "./pages/IndustryStorePurchasedFinal4";
+import IndustryStorePurchasedFinal5 from "./pages/IndustryStorePurchasedFinal5";
+import IndustryStorePurchasedFinal6 from "./pages/IndustryStorePurchasedFinal6";
+import IndustryStorePurchasedFinal7 from "./pages/IndustryStorePurchasedFinal7";
+import IndustryStorePurchasedFinal8 from "./pages/IndustryStorePurchasedFinal8";
+import IndustryStorePurchasedFinal9 from "./pages/IndustryStorePurchasedFinal9";
+import IndustryStorePurchasedFinal10 from "./pages/IndustryStorePurchasedFinal10";
 import OD from "./pages/OD";
 import OD1 from "./pages/OD1";
 import OD2 from "./pages/OD2";
@@ -830,87 +832,87 @@ function App() {
           path="/ISP"
           element={
             <ProtectedRoute>
-              <Industry_Store_Purchased />
+              <IndustryStorePurchased />
             </ProtectedRoute>
           }
         />
         <Route
-          path="/Industry_Store_purchased-1"
+          path="/IndustryStorepurchased1"
           element={
             <ProtectedRoute>
-              <Industry_Store_Purchased1 />
+              <IndustryStorePurchased1 />
             </ProtectedRoute>
           }
         />
         <Route
-          path="/Industry_Store_purchased-2"
+          path="/IndustryStorepurchased2"
           element={
             <ProtectedRoute>
-              <Industry_Store_Purchased2 />
+              <IndustryStorePurchased2 />
             </ProtectedRoute>
           }
         />
         <Route
-          path="/Industry_Store_purchased-3"
+          path="/IndustryStorepurchased3"
           element={
             <ProtectedRoute>
-              <Industry_Store_Purchased3 />
+              <IndustryStorePurchased3 />
             </ProtectedRoute>
           }
         />
         <Route
-          path="/Industry_Store_purchased-4"
+          path="/IndustryStorepurchased4"
           element={
             <ProtectedRoute>
-              <Industry_Store_Purchased4 />
+              <IndustryStorePurchased4 />
             </ProtectedRoute>
           }
         />
         <Route
-          path="/Industry_Store_purchased-5"
+          path="/IndustryStorepurchased5"
           element={
             <ProtectedRoute>
-              <Industry_Store_Purchased5 />
+              <IndustryStorePurchased5 />
             </ProtectedRoute>
           }
         />
         <Route
-          path="/Industry_Store_purchased-6"
+          path="/IndustryStorepurchased6"
           element={
             <ProtectedRoute>
-              <Industry_Store_Purchased6 />
+              <IndustryStorePurchased6 />
             </ProtectedRoute>
           }
         />
         <Route
-          path="/Industry_Store_purchased-7"
+          path="/IndustryStorepurchased7"
           element={
             <ProtectedRoute>
-              <Industry_Store_Purchased7 />
+              <IndustryStorePurchased7 />
             </ProtectedRoute>
           }
         />
         <Route
-          path="/Industry_Store_purchased-8"
+          path="/IndustryStorepurchased8"
           element={
             <ProtectedRoute>
-              <Industry_Store_Purchased8 />
+              <IndustryStorePurchased8 />
             </ProtectedRoute>
           }
         />
         <Route
-          path="/Industry_Store_purchased-9"
+          path="/IndustryStorepurchased9"
           element={
             <ProtectedRoute>
-              <Industry_Store_Purchased9 />
+              <IndustryStorePurchased9 />
             </ProtectedRoute>
           }
         />
         <Route
-          path="/Industry_Store_purchased-10"
+          path="/IndustryStorepurchased10"
           element={
             <ProtectedRoute>
-              <Industry_Store_Purchased10 />
+              <IndustryStorePurchased10 />
             </ProtectedRoute>
           }
         />
@@ -918,7 +920,7 @@ function App() {
           path="/ISP1-final"
           element={
             <ProtectedRoute>
-              <Industry_Store_Purchased_Final1 />
+              <IndustryStorePurchasedFinal1 />
             </ProtectedRoute>
           }
         />
@@ -926,7 +928,7 @@ function App() {
           path="/ISP2-final"
           element={
             <ProtectedRoute>
-              <Industry_Store_Purchased_Final2 />
+              <IndustryStorePurchasedFinal2 />
             </ProtectedRoute>
           }
         />
@@ -934,7 +936,7 @@ function App() {
           path="/ISP3-final"
           element={
             <ProtectedRoute>
-              <Industry_Store_Purchased_Final3 />
+              <IndustryStorePurchasedFinal3 />
             </ProtectedRoute>
           }
         />
@@ -942,7 +944,7 @@ function App() {
           path="/ISP4-final"
           element={
             <ProtectedRoute>
-              <Industry_Store_Purchased_Final4 />
+              <IndustryStorePurchasedFinal4 />
             </ProtectedRoute>
           }
         />
@@ -950,7 +952,7 @@ function App() {
           path="/ISP5-final"
           element={
             <ProtectedRoute>
-              <Industry_Store_Purchased_Final5 />
+              <IndustryStorePurchasedFinal5 />
             </ProtectedRoute>
           }
         />
@@ -958,7 +960,7 @@ function App() {
           path="/ISP6-final"
           element={
             <ProtectedRoute>
-              <Industry_Store_Purchased_Final6 />
+              <IndustryStorePurchasedFinal6 />
             </ProtectedRoute>
           }
         />
@@ -966,7 +968,7 @@ function App() {
           path="/ISP7-final"
           element={
             <ProtectedRoute>
-              <Industry_Store_Purchased_Final7 />
+              <IndustryStorePurchasedFinal7 />
             </ProtectedRoute>
           }
         />
@@ -974,7 +976,7 @@ function App() {
           path="/ISP8-final"
           element={
             <ProtectedRoute>
-              <Industry_Store_Purchased_Final8 />
+              <IndustryStorePurchasedFinal8 />
             </ProtectedRoute>
           }
         />
@@ -982,7 +984,7 @@ function App() {
           path="/ISP9-final"
           element={
             <ProtectedRoute>
-              <Industry_Store_Purchased_Final9 />
+              <IndustryStorePurchasedFinal9 />
             </ProtectedRoute>
           }
         />
@@ -990,7 +992,7 @@ function App() {
           path="/ISP10-final"
           element={
             <ProtectedRoute>
-              <Industry_Store_Purchased_Final10 />
+              <IndustryStorePurchasedFinal10 />
             </ProtectedRoute>
           }
         />
@@ -1115,6 +1117,14 @@ function App() {
             </ProtectedRoute>
           }
         />
+        <Route
+          path="/SP/SP-15"
+          element={
+            <ProtectedRoute>
+              <SP15 />
+            </ProtectedRoute>
+          }
+        />
          <Route
           path="/SP/SP-1/final"
           element={
@@ -1224,6 +1234,14 @@ function App() {
           element={
             <ProtectedRoute>
               <SPFINAL14 />
+            </ProtectedRoute>
+          }
+        />
+        <Route
+          path="/SP/SP-15/final"
+          element={
+            <ProtectedRoute>
+              <SPFINAL15 />
             </ProtectedRoute>
           }
         />

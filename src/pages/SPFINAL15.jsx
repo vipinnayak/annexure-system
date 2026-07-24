@@ -64,7 +64,7 @@ const navigate = useNavigate();
 <button className="back-btn" onClick={() => navigate(-1)}>
         ← Back
       </button>
-      <h2>Loss due to increase in Price from previous purchase from same supplier</h2>
+      <h2>Price Comparison</h2>
 
       <button className="send-btn" onClick={downloadExcel}>
         Download Report

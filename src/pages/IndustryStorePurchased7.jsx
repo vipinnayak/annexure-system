@@ -7,7 +7,7 @@ import "../styles/Annexure1.css";
 const GOOGLE_SCRIPT_URL =
   "https://script.google.com/macros/s/AKfycbzlt_JpYtW3VsqjOgGYaSWppcFiBqW-x0ldpJoBvPmMvcx_0Ala6WDzkAMDIMVP0MvzpQ/exec";
 
-const Industry_Store_Purchased5 = () => {
+const IndustryStorePurchased7 = () => {
   const navigate = useNavigate();
 
   /* ===== STATES ===== */
@@ -108,14 +108,14 @@ const Industry_Store_Purchased5 = () => {
 
           <button
             className="view-btn"
-            onClick={() => navigate("/ISP5-final")}
+            onClick={() => navigate("/ISP7-final")}
           >
             View Final Data
           </button>
         </div>
       </div>
 
-      <h2>PO Cancelled and new PO made at higher rate</h2>
+      <h2>ABC Analysis of Suppliers</h2>
       {/* <p>Purchase Records</p> */}
 
       {/* ================= FIRST DATA ================= */}
@@ -184,4 +184,4 @@ const Industry_Store_Purchased5 = () => {
   );
 };
 
-export default Industry_Store_Purchased5;
+export default IndustryStorePurchased7;

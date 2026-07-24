@@ -5,7 +5,7 @@ import { useNavigate } from "react-router-dom";
 const GOOGLE_SCRIPT_URL =
   "https://script.google.com/macros/s/AKfycbwnmK7ejITDNTC-NvoEQz4q514qqfxNi6OQ2NsNxV7ysJMtRjQn_dkUiXoCadP27F0XlA/exec";
 
-const Industry_Store_Purchased_Final6 = () => {
+const IndustryStorePurchasedFinal2 = () => {
   const [sheetData, setSheetData] = useState([]);
 const navigate = useNavigate();
   useEffect(() => {
@@ -55,7 +55,7 @@ const navigate = useNavigate();
   XLSX.utils.book_append_sheet(workbook, worksheet, "Final Data");
 
   // 5️⃣ Download file
-  XLSX.writeFile(workbook, "Material Excess Received against PO for more than 10 percent.xlsx");
+  XLSX.writeFile(workbook, "Loss due to increase in Price from previous purchase from Different supplier.xlsx");
 };
 
 
@@ -64,7 +64,7 @@ const navigate = useNavigate();
 <button className="back-btn" onClick={() => navigate(-1)}>
         ← Back
       </button>
-      <h2>Material Excess Received against PO for more than 10 percent</h2>
+      <h2>Loss due to increase in Price from previous purchase from Different supplier</h2>
 
       <button className="send-btn" onClick={downloadExcel}>
         Download Report
@@ -96,4 +96,4 @@ const navigate = useNavigate();
   );
 };
 
-export default Industry_Store_Purchased_Final6;
+export default IndustryStorePurchasedFinal2;

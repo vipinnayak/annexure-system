@@ -5,7 +5,7 @@ import "../styles/Annexure1.css";
 
 /* ✅ GOOGLE SCRIPT URL */
 const GOOGLE_SCRIPT_URL =
-  "https://script.google.com/macros/s/AKfycbzlt_JpYtW3VsqjOgGYaSWppcFiBqW-x0ldpJoBvPmMvcx_0Ala6WDzkAMDIMVP0MvzpQ/exec";
+  "https://script.google.com/macros/s/AKfycbxgZcDxUZs3W-7i0392aCrehV2zKWLV4e8NF4ux0bg3xCvkcmATgaE0hgPiJWse2sq0/exec";
 
 const SP15 = () => {
   const navigate = useNavigate();
@@ -115,7 +115,7 @@ const SP15 = () => {
         </div>
       </div>
 
-      <h2>Loss due to increase in Price from previous purchase from same supplier</h2>
+      <h2>Price Comparison</h2>
       {/* <p>Purchase Records</p> */}
 
       {/* ================= FIRST DATA ================= */}

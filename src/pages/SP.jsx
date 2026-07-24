@@ -134,6 +134,14 @@ const SP = () => {
            <p>Multiple PO Pending for Same Item in Same Division</p>
         </div>
 
+<div
+          className="store-card"
+          onClick={() => navigate("/SP/SP-15")}
+        >
+          <h3>SP15</h3>
+           <p>Price Comparison</p>
+        </div>
+
 
 
       </section>

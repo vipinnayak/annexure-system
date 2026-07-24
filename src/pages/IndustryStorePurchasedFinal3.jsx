@@ -5,7 +5,7 @@ import { useNavigate } from "react-router-dom";
 const GOOGLE_SCRIPT_URL =
   "https://script.google.com/macros/s/AKfycbwnmK7ejITDNTC-NvoEQz4q514qqfxNi6OQ2NsNxV7ysJMtRjQn_dkUiXoCadP27F0XlA/exec";
 
-const Industry_Store_Purchased_Final1 = () => {
+const IndustryStorePurchasedFinal3 = () => {
   const [sheetData, setSheetData] = useState([]);
 const navigate = useNavigate();
   useEffect(() => {
@@ -55,7 +55,7 @@ const navigate = useNavigate();
   XLSX.utils.book_append_sheet(workbook, worksheet, "Final Data");
 
   // 5️⃣ Download file
-  XLSX.writeFile(workbook, "Loss due to increase in Price from previous purchase from same supplier.xlsx");
+  XLSX.writeFile(workbook, "Same day Same Material Purchased at different price from same supplier.xlsx");
 };
 
 
@@ -64,7 +64,7 @@ const navigate = useNavigate();
 <button className="back-btn" onClick={() => navigate(-1)}>
         ← Back
       </button>
-      <h2>Loss due to increase in Price from previous purchase from same supplier</h2>
+      <h2>Same day Same Material Purchased at different price from same supplier</h2>
 
       <button className="send-btn" onClick={downloadExcel}>
         Download Report
@@ -96,4 +96,4 @@ const navigate = useNavigate();
   );
 };
 
-export default Industry_Store_Purchased_Final1;
+export default IndustryStorePurchasedFinal3;

@@ -7,7 +7,7 @@ import "../styles/Annexure1.css";
 const GOOGLE_SCRIPT_URL =
   "https://script.google.com/macros/s/AKfycbzlt_JpYtW3VsqjOgGYaSWppcFiBqW-x0ldpJoBvPmMvcx_0Ala6WDzkAMDIMVP0MvzpQ/exec";
 
-const Industry_Store_Purchased2 = () => {
+const IndustryStorePurchased9 = () => {
   const navigate = useNavigate();
 
   /* ===== STATES ===== */
@@ -108,14 +108,14 @@ const Industry_Store_Purchased2 = () => {
 
           <button
             className="view-btn"
-            onClick={() => navigate("/ISP2-final")}
+            onClick={() => navigate("/ISP9-final")}
           >
             View Final Data
           </button>
         </div>
       </div>
 
-      <h2>Loss due to increase in Price from previous purchase from Different supplier</h2>
+      <h2>Frequency of Purchase Orders</h2>
       {/* <p>Purchase Records</p> */}
 
       {/* ================= FIRST DATA ================= */}
@@ -184,4 +184,4 @@ const Industry_Store_Purchased2 = () => {
   );
 };
 
-export default Industry_Store_Purchased2;
+export default IndustryStorePurchased9;

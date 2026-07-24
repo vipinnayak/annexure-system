@@ -5,7 +5,7 @@ import { useNavigate } from "react-router-dom";
 const GOOGLE_SCRIPT_URL =
   "https://script.google.com/macros/s/AKfycbwnmK7ejITDNTC-NvoEQz4q514qqfxNi6OQ2NsNxV7ysJMtRjQn_dkUiXoCadP27F0XlA/exec";
 
-const Industry_Store_Purchased_Final7 = () => {
+const IndustryStorePurchasedFinal5 = () => {
   const [sheetData, setSheetData] = useState([]);
 const navigate = useNavigate();
   useEffect(() => {
@@ -55,7 +55,7 @@ const navigate = useNavigate();
   XLSX.utils.book_append_sheet(workbook, worksheet, "Final Data");
 
   // 5️⃣ Download file
-  XLSX.writeFile(workbook, "ABC Analysis of Suppliers.xlsx");
+  XLSX.writeFile(workbook, "PO Cancelled and new PO made at higher rate.xlsx");
 };
 
 
@@ -64,7 +64,7 @@ const navigate = useNavigate();
 <button className="back-btn" onClick={() => navigate(-1)}>
         ← Back
       </button>
-      <h2>ABC Analysis of Suppliers</h2>
+      <h2>PO Cancelled and new PO made at higher rate</h2>
 
       <button className="send-btn" onClick={downloadExcel}>
         Download Report
@@ -96,4 +96,4 @@ const navigate = useNavigate();
   );
 };
 
-export default Industry_Store_Purchased_Final7;
+export default IndustryStorePurchasedFinal5;
