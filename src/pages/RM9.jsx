@@ -148,14 +148,14 @@ const RM9 = () => {
         </div>
       )}
 
-      {/* ================= SECOND DATA ================= */}
-      {/* <h3 style={{ marginTop: "40px" }}>
+      ================= SECOND DATA =================
+      <h3 style={{ marginTop: "40px" }}>
         Upload Second Excel Data (Annexure-2)
       </h3>
       <div className="upload-box">
         <input type="file" accept=".xlsx,.xls" onChange={handleFileUpload2} />
         <p>Upload Second Excel File</p>
-      </div> */}
+      </div>
 
       {headers2.length > 0 && (
         <div className="table-wrapper">
